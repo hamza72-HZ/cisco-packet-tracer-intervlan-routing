@@ -2,7 +2,7 @@
 
 Práctica de segmentación de red y enrutamiento entre VLANs (**Inter-VLAN Routing**) desarrollada en **Cisco Packet Tracer** (nivel CCNA). El laboratorio conecta múltiples equipos distribuidos en dos switches (`SW1` y `SW2`) pertenecientes a tres VLANs distintas mediante enlaces troncales (**802.1Q**) y un router configurado bajo el modelo **Router-on-a-Stick**.
 
-![Topología de red]<img width="950" height="458" alt="image" src="https://github.com/user-attachments/assets/3097789f-1b4f-4ed4-bd7c-0de4591e8fcb" />
+<img width="950" height="458" alt="image" src="https://github.com/user-attachments/assets/3097789f-1b4f-4ed4-bd7c-0de4591e8fcb" />
 
 ## 1. Tabla de Direccionamiento y VLANs
 
